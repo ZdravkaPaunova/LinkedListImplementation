@@ -1,0 +1,14 @@
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.AssemblyInfoInputs.cache
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.AssemblyInfo.cs
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.csproj.CoreCompileInputs.cache
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\bin\Debug\net10.0\LinkedListImplementation.exe
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\bin\Debug\net10.0\LinkedListImplementation.deps.json
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\bin\Debug\net10.0\LinkedListImplementation.runtimeconfig.json
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\bin\Debug\net10.0\LinkedListImplementation.dll
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\bin\Debug\net10.0\LinkedListImplementation.pdb
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.dll
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\refint\LinkedListImplementation.dll
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.pdb
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\LinkedListImplementation.genruntimeconfig.cache
+C:\Users\1212-7\Desktop\Zdravka10a\LinkedListImplementation\obj\Debug\net10.0\ref\LinkedListImplementation.dll

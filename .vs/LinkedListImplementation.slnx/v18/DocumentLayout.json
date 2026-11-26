@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3443D695-5393-831A-1B44-56FFECFE0A72}|LinkedListImplementation.csproj|c:\\users\\1212-7\\desktop\\zdravka10a\\linkedlistimplementation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443D695-5393-831A-1B44-56FFECFE0A72}|LinkedListImplementation.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443D695-5393-831A-1B44-56FFECFE0A72}|LinkedListImplementation.csproj|c:\\users\\1212-7\\desktop\\zdravka10a\\linkedlistimplementation\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443D695-5393-831A-1B44-56FFECFE0A72}|LinkedListImplementation.csproj|solutionrelative:linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443D695-5393-831A-1B44-56FFECFE0A72}|LinkedListImplementation.csproj|c:\\users\\1212-7\\desktop\\zdravka10a\\linkedlistimplementation\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443D695-5393-831A-1B44-56FFECFE0A72}|LinkedListImplementation.csproj|solutionrelative:node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\LinkedList.cs",
+              "RelativeDocumentMoniker": "LinkedList.cs",
+              "ToolTip": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\LinkedList.cs",
+              "RelativeToolTip": "LinkedList.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwFAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T06:43:38.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\Node.cs",
+              "RelativeDocumentMoniker": "Node.cs",
+              "ToolTip": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\Node.cs",
+              "RelativeToolTip": "Node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T06:43:16.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\1212-7\\Desktop\\Zdravka10a\\LinkedListImplementation\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T06:42:24.513Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
